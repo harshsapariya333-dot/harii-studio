@@ -1,0 +1,12 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# The site is a Vite + React app that lives in a subfolder of this repository.
+[build]
+  base = "HARII-contact-final-updated"
+  # Install dependencies from package-lock.json before building, so the vite binary is available
+  command = "npm ci && npm run build"
+  # Relative to the base directory: Vite writes the built site to HARII-contact-final-updated/dist
+  publish = "dist"
+
+  [build.environment]
+    NODE_VERSION = "22"
